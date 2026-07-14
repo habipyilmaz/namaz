@@ -5,9 +5,9 @@ export default function Home() {
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
     <div>
       
-       <h1>SAV - selam - 1</h1>
-      <h1>BÖLME İŞLEMİ YAPTIK ARILARDA ÇOK ŞÜKÜR İNŞALLAH BAŞARILI OLUR</h1>      
-        <h1>SAV</h1>
+       <h1>RUKİYE SENA YILMAZ</h1>
+      <h1>HAYDİ BİSMİLLAH</h1>
+      
     </div>
     </div>
   );
